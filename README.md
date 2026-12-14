@@ -8,35 +8,33 @@
   <img src="https://img.shields.io/badge/focus-Agentic%20AI%20%C2%B7%20ICM-1A1A1A?style=flat-square" alt="Focus">
 </p>
 
-<p align="center"><i>「改善」 kaizen: small, steady improvements that compound.</i></p>
-
 <p align="center"><img src="assets/divider.svg" width="60%" alt=""></p>
 
-## 初め · Hajime, the beginning
+## About me
 
 I'm a **Product Manager with 6+ years in financial services and life sciences**, turning enterprise workflows into AI-ready products.
 
 At **American Express** I own an incentive compensation platform built on Varicent ICM, from discovery to launch. Before that, at **WNS** I worked on pharma sales analytics, forecasting and incentive compensation. Today I build **GenAI and agentic AI** solutions that sit on top of the enterprise systems I know well.
 
-## 改善 · Kaizen, impact so far
+## Impact so far
 
 | | |
 | --- | --- |
-| 🏮 **0 → 1 launch** | Took an incentive compensation platform from discovery to launch for **450+ users**. It cut admin cost by **25%** and manual work by **60%+**, and the zero-defect rollout won an **SVP Award** |
-| 🌊 **Data at scale** | Helped shape an incentive data pipeline handling **~12M records a month** and six self-service reports, cutting payout cycle time by **~40%** |
-| 🎋 **Build vs buy** | Benchmarked two platform build approaches on a real production component, showing **~60% less build effort** and shaping the tech roadmap |
-| ⛩️ **Trust by design** | Built 30+ controls, maker-checker workflows and quality gates into the platform, with **zero audit findings** and **100% payout accuracy** |
-| 🌸 **GenAI** | Pitched a GenAI policy assistant proof of concept that placed **2nd in front of EVP leadership**, sized at ~6,000 hours saved a year across 10 markets |
+| **0 → 1 launch** | Took an incentive compensation platform from discovery to launch for **450+ users**. It cut admin cost by **25%** and manual work by **60%+**, and the zero-defect rollout won an **SVP Award** |
+| **Data at scale** | Helped shape an incentive data pipeline handling **~12M records a month** and six self-service reports, cutting payout cycle time by **~40%** |
+| **Build vs buy** | Benchmarked two platform build approaches on a real production component, showing **~60% less build effort** and shaping the tech roadmap |
+| **Trust by design** | Built 30+ controls, maker-checker workflows and quality gates into the platform, with **zero audit findings** and **100% payout accuracy** |
+| **GenAI** | Pitched a GenAI policy assistant proof of concept that placed **2nd in front of EVP leadership**, sized at ~6,000 hours saved a year across 10 markets |
 
 <p align="center"><img src="assets/divider.svg" width="60%" alt=""></p>
 
-## 作品 · Sakuhin, selected work
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🗻 Agentic AI for enterprise ICM
+### Agentic AI for enterprise ICM
 An Agent Skill that lets LLM agents work with **Varicent ICM** through its API: endpoint discovery across 950+ operations, read-only by default, and auto-generated technical documentation of compensation models.
 
 `agent-skills` `agentic-ai` `python` · *private for now*
@@ -44,7 +42,7 @@ An Agent Skill that lets LLM agents work with **Varicent ICM** through its API: 
 </td>
 <td width="50%" valign="top">
 
-### 🎮 [Game Value Finder](https://github.com/chxio/Game-Value-Finder-MVP)
+### [Game Value Finder](https://github.com/chxio/Game-Value-Finder-MVP)
 An MVP I shipped that ranks discounted PC, Xbox and PlayStation games by a custom **value score** combining discount, rating and price.
 
 `react` `typescript` `openapi` `mvp`
@@ -54,7 +52,7 @@ An MVP I shipped that ranks discounted PC, Xbox and PlayStation games by a custo
 <tr>
 <td width="50%" valign="top">
 
-### 🍱 [GenAI OrderBot](https://github.com/chxio/GenAIChatBot)
+### [GenAI OrderBot](https://github.com/chxio/GenAIChatBot)
 A restaurant ordering assistant where the **system prompt is the product spec**: persona, menu grounding and order flow.
 
 `llm` `openai` `prompt-design`
@@ -62,7 +60,7 @@ A restaurant ordering assistant where the **system prompt is the product spec**:
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [ML and DL journey](https://github.com/chxio/MLDLmaster-assignments)
+### [ML and DL journey](https://github.com/chxio/MLDLmaster-assignments)
 From Python basics to ANNs, CNNs with Keras Tuner, and running **Llama 2** locally.
 
 `deep-learning` `keras` `llama2`
@@ -72,7 +70,7 @@ From Python basics to ANNs, CNNs with Keras Tuner, and running **Llama 2** local
 </table>
 
 <details>
-<summary><b>More from the notebook 📓</b></summary>
+<summary><b>More projects</b></summary>
 <br>
 
 - [Fetal health EDA](https://github.com/chxio/CTG-EDA): drivers of an unhealthy fetal state, checked against NICE guidance
@@ -86,7 +84,7 @@ From Python basics to ANNs, CNNs with Keras Tuner, and running **Llama 2** local
 
 <p align="center"><img src="assets/divider.svg" width="60%" alt=""></p>
 
-## 道具 · Dōgu, tools of the craft
+## Toolkit
 
 **Product** &nbsp; 0-to-1 products · discovery · roadmapping · backlog prioritisation · Agile/Scrum · UAT · change management · global stakeholder alignment
 
@@ -105,20 +103,20 @@ From Python basics to ANNs, CNNs with Keras Tuner, and running **Llama 2** local
   <img src="https://img.shields.io/badge/Varicent%20ICM-C8102E?style=flat-square" alt="Varicent ICM">
 </p>
 
-## 道 · Michi, the path
+## My path
 
 ```
 2016 ─ 2020   🎓  B.E. Electronics & Communication, NSIT New Delhi
-2020 ─ 2025   🌱  Senior Analyst, WNS: pharma analytics, forecasting, ICM automation, an LLM analytics pilot
+2020 ─ 2025   📊  Senior Analyst, WNS: pharma analytics, forecasting, ICM automation, an LLM analytics pilot
 2023          🧠  ML & DL Master (iNeuron.ai) · Microsoft GenAI Essentials
-2025 ─ now    🏯  Product Management, American Express: ICM platform, GenAI innovation
+2025 ─ now    💼  Product Management, American Express: ICM platform, GenAI innovation
 2025          📜  Aha! Product Management Professional · Atlassian Agile Project Management
 ```
 
 <p align="center"><img src="assets/divider.svg" width="60%" alt=""></p>
 
 <p align="center">
-  <b>縁 · En, connection</b><br>
+  <b>Let's connect</b><br>
   Happy to talk about AI product management, agentic AI or sales performance management.<br>
-  <a href="https://www.linkedin.com/in/chxio/">Say hello on LinkedIn</a> 🍵
+  <a href="https://www.linkedin.com/in/chxio/">Say hello on LinkedIn</a>
 </p>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Naveen Yogi · AI Product Manager" width="100%">
+  <img src="assets/banner.svg?v=2" alt="Naveen Yogi · AI Product Manager" width="100%">
 </p>
 
 <p align="center">

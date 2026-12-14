@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="24" viewBox="0 0 800 24" role="img" aria-label="divider">
+  <line x1="40" y1="12" x2="370" y2="12" stroke="#1F3A5F" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="400" cy="12" r="7" fill="#C8102E"/>
+  <circle cx="400" cy="12" r="11" fill="none" stroke="#C8102E" stroke-opacity="0.4"/>
+  <line x1="430" y1="12" x2="760" y2="12" stroke="#1F3A5F" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

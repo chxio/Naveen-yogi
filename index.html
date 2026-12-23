@@ -65,6 +65,16 @@ footer{font-size:13px;color:var(--mute);padding-block:22px;border-top:1px solid 
 .steps{flex-direction:column-reverse;height:auto;align-items:stretch;gap:5px}.steps li{flex:none;height:auto;padding:16px 20px;border-radius:20px}.s1{min-height:200px;margin-right:24%}.s2{min-height:80px;margin-right:12%}.s3{min-height:120px}
 .bento li,.bento li.w,.bento li:last-child{grid-column:span 6;padding:24px}.proj>li{grid-template-columns:1fr}}
 
+/* hidden surprise: press "Always learning." or type goku */
+#egg{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:default}#egg i{font-style:normal;color:var(--blue)}#egg:hover i{cursor:pointer}
+dialog{border:0;padding:0;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:26px;background:var(--bg);color:var(--ink);text-align:center;overflow:hidden auto}
+dialog::backdrop{background:#0F172ACC}
+.aura{position:relative;display:grid;place-items:center;padding:44px 0 34px;background:var(--ink);overflow:hidden}
+.aura img{position:relative;display:block;width:min(270px,68%);height:auto;border-radius:26px;box-shadow:0 0 0 5px var(--blue)}
+.aura::before,.aura::after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;border:3px solid var(--blue);opacity:.5}.aura::after{width:400px;height:400px;opacity:.25}
+.say{padding:26px 24px 28px}.say h3{font-size:26px}.say p{color:var(--mute);margin:8px 0 20px}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}.aura::before,.aura::after{animation:up 1.8s ease-out infinite}.aura::after{animation-delay:.6s}}
+@keyframes pop{from{transform:scale(.8);opacity:0}}@keyframes up{from{transform:scale(.7);opacity:.8}to{transform:scale(1.5);opacity:0}}
 /* phone only */
 .dock,.dots,.keys{display:none}
 @media(max-width:640px){
@@ -143,7 +153,7 @@ kbd{font:inherit;color:var(--ink);border:1px solid var(--line);border-bottom-wid
 </ul></div></section>
 
 <section class="soft"><div class="in two">
-<div><h2>Always learning.</h2><p class="lead">Bachelor of Engineering in Electronics and Communication, Netaji Subhas Institute of Technology, New Delhi, 2016 to 2020.</p></div>
+<div><h2><button id="egg" type="button" aria-haspopup="dialog">Always learning<i>.</i></button></h2><p class="lead">Bachelor of Engineering in Electronics and Communication, Netaji Subhas Institute of Technology, New Delhi, 2016 to 2020.</p></div>
 <ul class="cert" id="cert" style="margin-top:0">
 <li>IBM AI Product Manager<span>2026</span></li><li>IBM Product Manager<span>2026</span></li><li>Aha! Product Management Professional<span>2025</span></li><li>Atlassian Agile Project Management<span>2025</span></li><li>Machine Learning and Deep Learning Master, iNeuron.ai<span>2023</span></li><li>Career Essentials in Generative AI, Microsoft and LinkedIn<span>2023</span></li><li>Google Data Analytics<span>2021</span></li></ul>
 </div></section>
@@ -155,6 +165,8 @@ kbd{font:inherit;color:var(--ink);border:1px solid var(--line);border-bottom-wid
 <p class="keys"><span><kbd>J</kbd>next section</span><span><kbd>K</kbd>previous section</span><span><kbd>C</kbd>copy my email address</span></p>
 </div></section>
 </main>
+<dialog id="goku" aria-labelledby="gokuT"><div class="aura"><img src="keep-learning.jpg" width="800" height="740" loading="lazy" alt="Naveen smiling, in a black T-shirt with an anime print"></div>
+<div class="say"><h3 id="gokuT">I keep learning, just like Goku.</h3><p>You found the hidden bit. There is always a next level.</p><button class="btn" id="shut" type="button">Back to work</button></div></dialog>
 <div class="dock off" id="dock"><button class="btn" id="copy2" type="button">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/chxio" target="_blank" rel="noopener">LinkedIn</a></div>
 <footer><div class="in">This is my personal page. It is not affiliated with or endorsed by the companies mentioned.</div></footer>
 <script>{
@@ -172,14 +184,19 @@ dots.forEach((d,i)=>d.addEventListener('click',()=>row.scrollTo({left:cards[i].o
 row.addEventListener('scroll',mark,{passive:true});mark();
 const dock=()=>$('dock').classList.toggle('off',scrollY<innerHeight*.6||$('contact').getBoundingClientRect().top<innerHeight*.7);
 addEventListener('scroll',dock,{passive:true});dock();
+// Hidden surprise.
+const egg=$('goku'),power=()=>{if(!egg.open){egg.showModal();navigator.vibrate?.([20,40,20,40,60])}};
+$('egg').addEventListener('click',power);$('shut').addEventListener('click',()=>egg.close());
+egg.addEventListener('click',e=>{if(e.target===egg)egg.close()});
 // Laptop: the career graphic leans towards the pointer, tiles light up under it, and keys move around.
 if(matchMedia('(hover: hover) and (pointer: fine)').matches){
 const st=document.querySelector('.steps');
 st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect();st.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*12+'deg');st.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*8+'deg')});
 st.addEventListener('pointerleave',()=>{st.style.removeProperty('--ry');st.style.removeProperty('--rx')});
 for(const t of cards)t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect();t.style.setProperty('--x',e.clientX-r.left+'px');t.style.setProperty('--y',e.clientY-r.top+'px')});
+let typed='';
 const secs=[...document.querySelectorAll('main>section')];
-addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase(),top=s=>s.getBoundingClientRect().top-53;
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||egg.open)return;const k=e.key.toLowerCase();typed=(typed+k).slice(-4);if(typed==='goku'){typed='';return power()}if(typed.endsWith('gok'))return;const top=s=>s.getBoundingClientRect().top-53;
 if(k==='c')copy($('copy'));
 const to=k==='j'?secs.find(s=>top(s)>8):k==='k'?secs.findLast(s=>top(s)<-8):0;
 if(to)scrollTo({top:Math.max(0,scrollY+top(to)),behavior:go()})});
